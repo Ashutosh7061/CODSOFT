@@ -17,7 +17,7 @@ public class Grade_Calculator {
     int sum=(m1+m2+m3+m4+m5);
     System.out.println("The total Marks obtained out of 500 is :"+sum);
     
-    float avg=(sum/5);
+    float avg=(sum/5.0f);
     System.out.println("The average percentage is:"+avg);
     
     
