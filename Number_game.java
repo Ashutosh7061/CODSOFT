@@ -29,7 +29,6 @@ public class Number_game {
              else
                  System.out.println("Try again..!!..Your input is low");
              if(chances>=10) {
-                 chances++;
                  break;
              }
    
