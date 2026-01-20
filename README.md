@@ -19,7 +19,7 @@ java ATM_Interface
 
 **Usage:**
 - Enter your initial deposit amount
-- Use -1 for withdraw, 1 for deposit, 5 for checking balance, and 0 for ending
+- Select -1 to withdraw, 1 to deposit, 5 to check balance, and 0 to exit
 
 ### 2. Grade Calculator (Grade_Calculator.java)
 A program that calculates total marks, average percentage, and assigns grades based on marks obtained in 5 subjects.
@@ -55,4 +55,4 @@ java Number_game
 - Java Development Kit (JDK) 8 or higher
 
 ## Author
-CODSOFT Internship Project
+Created during CODSOFT Internship
